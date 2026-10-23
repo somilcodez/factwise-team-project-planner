@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.idea/
+.vscode/
+# Runtime data is local and must not be committed.
+db/*.json
+out/*.txt
